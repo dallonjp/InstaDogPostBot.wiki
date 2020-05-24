@@ -15,7 +15,7 @@ This was a fun little weekend project in Selenium Automation. Please feel free t
 ### URLLIB
 
 # Usage
-## Simply clone the repository and edit the instadog.py script 
+## Simply clone the repository, compile the AutoIt3 script, edit the instadog.py script, and run! 
 ### Packages and AutoIt3
 * Install all required packages
 1. Selenium

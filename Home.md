@@ -16,8 +16,15 @@ This was a fun little weekend project in Selenium Automation. Please feel free t
 
 # Usage
 ## Simply clone the repository and edit the instadog.py script 
+### Packages and AutoIt3
+* Install all required packages
+1. Selenium
+2. Imagesize
+3. JSON
+4. URLLIB
+* Edit the chromefileupload.au3 file paths using SciTE4AutoIt3 
+* Compile the chromefileupload.au3 script using SciTE4AutoIt3's `Compile` tool, making note of where it is saved.
+### Edit the python script
 * Edit all paths so that they match with the locations of the AutoIt3 Script and dogquotes.txt on user's machine. 
 * Edit the instagram user login info so that the script can login to the user's instagram account.
-* Install all required packages
-* Compile the chromefileupload.au3 script using SciTE4AutoIt3's `Compile` tool
 * Run the instadog.py script using Python >= 3.5

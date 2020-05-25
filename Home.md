@@ -27,4 +27,4 @@ This was a fun little weekend project in Selenium Automation. Please feel free t
 ### Edit the python script
 * Edit all paths so that they match with the locations of the AutoIt3 executable and dogquotes.txt on user's machine. 
 * Edit the instagram user login info so that the script can login to the user's instagram account.
-* Run the instadog.py script using Python >= 3.5
+* Run the instadogpostbot.py script using Python >= 3.5
